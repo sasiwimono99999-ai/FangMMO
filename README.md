@@ -1,0 +1,2 @@
+# FangMMO
+Minecraft MMO Plugin
