@@ -1,0 +1,13 @@
+
+name: FangMMO
+version: '1.0.0'
+main: me.fang.mmo.FangMMO
+api-version: '1.21'
+author: Fang
+description: Custom MMO Level System
+
+commands:
+  level:
+    description: Check your MMO level
+    usage: /level
+    
